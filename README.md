@@ -7,6 +7,7 @@ Static pages and presentation materials for sharing study notes, seminar slides,
 - [Home](https://wjm9765.github.io/gh-pages/index.html)
 - [ASW 4.29 AI Common Language](https://wjm9765.github.io/gh-pages/ASW/4_29.html)
 - [Audio Safety in Large Audio-Language Models](https://wjm9765.github.io/gh-pages/AudioSafety/Audio%20Safety%20in%20Large%20Audio-Language%20Models.pdf)
+- [CH8 피드백 · 자연어와 벡터 임베딩](https://wjm9765.github.io/gh-pages/saessak/nlp-embedding/)
 - [PCA · SVD — 차원축소](https://wjm9765.github.io/gh-pages/saessak/pca-svd/)
 - [MML Feedback](https://wjm9765.github.io/gh-pages/saessak/mml-feedback/)
 - [새싹반-ML 피드백1](https://wjm9765.github.io/gh-pages/saessak/ml-feedback1/)
